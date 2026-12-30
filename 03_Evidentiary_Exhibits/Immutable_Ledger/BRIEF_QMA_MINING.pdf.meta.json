@@ -1,0 +1,15 @@
+{
+  "key": "BRIEF_QMA_MINING",
+  "filename": "BRIEF_QMA_MINING.pdf",
+  "origin": "DIRECT_OURCOMMONS_CC39_HARVEST",
+  "url": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14347975/br-external/QuebecMiningAssociation-067-261110-024-e.pdf",
+  "final_url": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14347975/br-external/QuebecMiningAssociation-067-261110-024-e.pdf",
+  "http_status": 200,
+  "content_type": "application/pdf",
+  "sha256": "0b3bf0224613526a2ae79fe0ca7415ddb76764904d433a849562f6ac341c8a0e",
+  "bytes": 394451,
+  "status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "captured_at": "2026-12-30T07:45:45.614720+00:00",
+  "custodian": "GRA automated local harvest (pending human/counsel review)",
+  "repo_ledger_path": "03_Evidentiary_Exhibits/Immutable_Ledger/BRIEF_QMA_MINING.pdf"
+}

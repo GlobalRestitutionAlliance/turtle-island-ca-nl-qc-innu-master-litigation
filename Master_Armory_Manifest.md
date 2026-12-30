@@ -1,20 +1,6 @@
-# Master Armory Manifest — Innu (Nitassinan) — Canada
+# Master Armory Manifest — turtle-island-ca-nl-qc-innu-master-litigation
 
-**Generated:** 2026-12-28
-**Status:** SCAFFOLD — verification required. No fabricated citations, instruments, or amounts.
-
-## Campaign
-- Repository: `turtle-island-ca-nl-qc-innu-master-litigation`
-- Claimant polity / people: Innu (Montagnais/Naskapi) people
-- Offending nation: Canada / Quebec / Newfoundland & Labrador
-- Primary issues: colonial disposition; self-determination denial; occupation/extraction (scope-adjust per README anchors) — verification required
-- Instrument anchors: UNDRIP (2007); ICCPR; ICESCR; James Bay and Northern Quebec Agreement lineage (verify); Regional human rights system (verify applicable instrument) (verify)
-
-## Inventory
-- Certified instruments: **0** (SCAFFOLD)
-- Restitution pool: **UNQUANTIFIED** (no amounts asserted; quantification requires vetted damages methodology + primary-source inputs)
-- Vectors: **0 verified** (vector index populated in Phases D-G under review gates)
-
-## Verification Gates
-- All claims require primary-source verification.
-- All citations require local hashed artifacts and human sign-off before VERIFIED status.
+- **Vectors:** **14** (**8** vein anchors across **8** strata)
+- **Actors:** **24** | **Bidirectional Edges:** **27** | **Interlock Chains:** **3**
+- **Engine:** `retroactive_vein_strata_engine.py v1.0.0`
+- **Verified:** **0** *(research gathering & drafts only)*

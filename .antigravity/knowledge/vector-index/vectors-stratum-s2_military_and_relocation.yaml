@@ -1,0 +1,57 @@
+vector_index:
+  campaign: turtle-island-ca-nl-qc-innu-master-litigation
+  engine: retroactive_vein_strata_engine v1.0.0
+  stratum: S2_MILITARY_AND_RELOCATION
+  total_vectors: 1
+  last_updated: '2026-12-30T07:46:59.545049+00:00'
+  vectors:
+  - vector_id: INN-0012
+    vector_name: Goose Bay NATO Low-Level Flights (1980s-90s) & Davis Inlet Relocation (1967-2002)
+    historical_date: 1967-2002
+    year_start: 1967
+    year_end: 2002
+    era: S2_MILITARY_AND_RELOCATION
+    category: Military & Forced Relocation
+    significance: HIGH
+    stratum: S2_MILITARY_AND_RELOCATION
+    sector: CA_Strata
+    description: 1967 provincial/church relocation of Mushuau Innu from Old Davis Inlet to Iluikoyak Island (no
+      running water/sewer) triggered acute humanitarian crisis until 2002 move to Natuashish; 1980s-90s NATO low-level
+      jet testing drew sustained Innu runway occupations.
+    actors_and_roles:
+    - name: Dept. of National Defence / NATO / NL & Church
+      category: MILITARY_POLICE
+      role: Air-base & relocation authorities
+      interest: Cold War flight-training revenue
+    follow_the_money: NATO host-nation payments vs. catastrophic social/health trauma in relocated Davis Inlet.
+    motive_and_quid_pro_quo: Prioritize Cold War training corridor & administrative convenience.
+    beneficiaries_and_losers:
+      winners:
+      - Defense alliances & Goose Bay base economy
+      losers:
+      - Mushuau & Sheshatshiu Innu
+      successors: []
+    timeline_links:
+      antecedents:
+      - 1534 Cartier / 1603 Tadoussac Fur Trade & 1670 HBC Charter
+      aftermath:
+      - Bill C-39 (S.C. 2026, c. 36) & Aug. 2026 Churchill Falls / Gull Island DCIA
+      modern_successors:
+      - Ongoing data-gathering & counsel-review draft
+    linked_vectors:
+    - INN-0008
+    - INN-0011
+    - INN-VEC-0001
+    primary_source: Canadian Human Rights Commission Innu report (PENDING_PRIMARY_SOURCE)
+    corroborating_sources: turtle-island-ca-nunavut-inuit-master-litigation
+    source_families:
+    - government_archive
+    - research_lead
+    citation: Goose Bay NATO Low-Level Flights (1980s-90s) & Davis Inlet Relocation (1967-2002) (PENDING_PRIMARY_SOURCE)
+    evidence_hook: Data-gathering & counsel-review draft lead (not verified, not adjudicated).
+    source_artifact_id: null
+    sha256_hash: null
+    status: PENDING_PRIMARY_SOURCE
+    traceability_tier: 2
+    hardened_date: '2026-12-30'
+    vein_node: true

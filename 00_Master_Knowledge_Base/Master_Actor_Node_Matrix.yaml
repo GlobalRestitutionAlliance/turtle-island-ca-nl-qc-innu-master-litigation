@@ -1,0 +1,152 @@
+campaign: turtle-island-ca-nl-qc-innu-master-litigation
+total_entities: 24
+entities:
+- name: Crown in Right of Canada
+  category: STATE
+  span: 2021-2026
+  mentions: 3
+  vectors:
+  - INN-0005
+  - INN-0004
+  - INN-0001
+- name: Supreme Court of Canada
+  category: COURT
+  span: 1982-2024
+  mentions: 2
+  vectors:
+  - INN-0007
+  - INN-0006
+- name: Parliament of Canada (45th Parl., 1st Sess.)
+  category: LEGISLATURE
+  span: 2025-2026
+  mentions: 2
+  vectors:
+  - INN-0004
+  - INN-0001
+- name: Assembly of First Nations (AFN)
+  category: INDIGENOUS_ORG
+  span: 2025-2026
+  mentions: 2
+  vectors:
+  - INN-0004
+  - INN-0001
+- name: Papacy / Holy See (Vatican)
+  category: CHURCH
+  span: 1452-1763
+  mentions: 1
+  vectors:
+  - INN-0009
+- name: British Crown & French Crown
+  category: STATE
+  span: 1452-1763
+  mentions: 1
+  vectors:
+  - INN-0009
+- name: Basque/French Whalers, Chauvin/Champlain & HBC
+  category: CORPORATION
+  span: 1530-1670
+  mentions: 1
+  vectors:
+  - INN-0013
+- name: Innu Nations (Labrador & Quebec)
+  category: FIRST_NATION
+  span: 1603-2026
+  mentions: 1
+  vectors:
+  - INN-VEC-0001
+- name: Department of Indian Affairs (later INAC / ISC / CIRNAC)
+  category: AGENCY
+  span: 1867-1996
+  mentions: 1
+  vectors:
+  - INN-0008
+- name: Christian Churches (Catholic, Anglican, United, Presbyterian)
+  category: CHURCH
+  span: 1867-1996
+  mentions: 1
+  vectors:
+  - INN-0008
+- name: RCMP / North-West Mounted Police
+  category: MILITARY_POLICE
+  span: 1867-1996
+  mentions: 1
+  vectors:
+  - INN-0008
+- name: Iron Ore Co. of Canada (Rio Tinto) / Brinco / Nalcor
+  category: CORPORATION
+  span: 1954-2026
+  mentions: 1
+  vectors:
+  - INN-0011
+- name: Dept. of National Defence / NATO / NL & Church
+  category: MILITARY_POLICE
+  span: 1967-2002
+  mentions: 1
+  vectors:
+  - INN-0012
+- name: Mikisew Cree First Nation
+  category: FIRST_NATION
+  span: 2012-2019
+  mentions: 1
+  vectors:
+  - INN-0006
+- name: NWAC / Indigenous Leadership Initiative / Amnesty International
+  category: INDIGENOUS_ORG
+  span: 2021-2026
+  mentions: 1
+  vectors:
+  - INN-0005
+- name: Prime Minister Mark Carney / Federal Cabinet
+  category: EXECUTIVE
+  span: 2026-2026
+  mentions: 1
+  vectors:
+  - INN-0001
+- name: Impact Assessment Agency of Canada (IAAC)
+  category: AGENCY
+  span: 2026-2026
+  mentions: 1
+  vectors:
+  - INN-0002
+- name: Major Projects Office / Crown Consultation Hub
+  category: AGENCY
+  span: 2026-2026
+  mentions: 1
+  vectors:
+  - INN-0002
+- name: Indigenous Centre for Cumulative Effects / Technical Units
+  category: INDIGENOUS_ORG
+  span: 2026-2026
+  mentions: 1
+  vectors:
+  - INN-0002
+- name: Transport Canada
+  category: AGENCY
+  span: 2026-2026
+  mentions: 1
+  vectors:
+  - INN-0003
+- name: Railway Association of Canada (RAC)
+  category: INDUSTRY_ASSOC
+  span: 2026-2026
+  mentions: 1
+  vectors:
+  - INN-0003
+- name: Association of Canadian Port Authorities / Marine Chamber
+  category: INDUSTRY_ASSOC
+  span: 2026-2026
+  mentions: 1
+  vectors:
+  - INN-0003
+- name: NL Hydro, Hydro-Québec, Canada
+  category: CROWN_CORP
+  span: 2026-2026
+  mentions: 1
+  vectors:
+  - INN-0010
+- name: Innu Nation (Labrador) & QC Innu
+  category: FIRST_NATION
+  span: 2026-2026
+  mentions: 1
+  vectors:
+  - INN-0010

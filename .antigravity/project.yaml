@@ -1,0 +1,15 @@
+campaign: turtle-island-ca-nl-qc-innu-master-litigation
+offending_nation: Canada, Quebec & Newfoundland and Labrador
+offending_iso2: CA
+victim_polity: Innu Nation of Nitassinan (Labrador & Eastern Quebec — Matimekush-Lac
+  John, Sheshatshiu, Natuashish/Utshimassit, Uashat mak Mani-utenam)
+modern_anchor: Bill C-39 (S.C. 2026, c. 36) & Aug. 2026 Churchill Falls / Gull Island
+  DCIA
+origin_anchor: 1534 Cartier / 1603 Tadoussac Fur Trade & 1670 HBC Charter
+total_vectors: 14
+vein_nodes: 8
+total_strata: 8
+total_actors: 24
+total_edges: 27
+status: PHASE_D_E_LOCAL_ONLY_NOT_ON_GITHUB
+engine: 1.0.0

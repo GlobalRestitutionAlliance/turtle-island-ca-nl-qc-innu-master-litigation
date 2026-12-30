@@ -1,0 +1,2 @@
+vector_id,vein_node,year_start,year_end,vector_name,category,significance,status,actors_count,follow_the_money,linked_vectors
+INN-0012,True,1967,2002,Goose Bay NATO Low-Level Flights (1980s-90s) & Davis Inlet Relocation (1967-2002),Military & Forced Relocation,HIGH,PENDING_PRIMARY_SOURCE,1,NATO host-nation payments vs. catastrophic social/health trauma in relocated Davis Inlet.,INN-0008;INN-0011;INN-VEC-0001
