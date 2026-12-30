@@ -1,0 +1,61 @@
+vector_index:
+  campaign: turtle-island-ca-nl-qc-innu-master-litigation
+  engine: retroactive_vein_strata_engine v1.0.0
+  stratum: S2_MEGA_HYDRO_AND_MINING
+  total_vectors: 1
+  last_updated: '2026-12-30T07:46:59.545049+00:00'
+  vectors:
+  - vector_id: INN-0011
+    vector_name: Upper Churchill (1969), Muskrat Falls & IOC/Rio Tinto Iron Ore Mining (Schefferville)
+    historical_date: 1954-2026
+    year_start: 1954
+    year_end: 2026
+    era: S2_MEGA_HYDRO_AND_MINING
+    category: Extractive & Hydro Displacement
+    significance: CRITICAL
+    stratum: S2_MEGA_HYDRO_AND_MINING
+    sector: CA_Strata
+    description: 1954 Quebec North Shore & Labrador Railway opened Schefferville iron-ore boom (Iron Ore Co. of
+      Canada / Rio Tinto) bisecting caribou/hunting routes; 1969 Upper Churchill flooded ancestral graves/traplines;
+      Muskrat Falls cost overruns & methylmercury risk triggered protests.
+    actors_and_roles:
+    - name: Iron Ore Co. of Canada (Rio Tinto) / Brinco / Nalcor
+      category: CORPORATION
+      role: Mine & dam builders
+      interest: Steel iron-ore & hydro revenue
+    follow_the_money: Decades of iron-ore & power revenues vs. uncompensated contamination & flooding across Mishta-shipu
+      & Matimekush.
+    motive_and_quid_pro_quo: Extract northern Labrador/QC iron ore & hydro power prior to settling Innu title.
+    beneficiaries_and_losers:
+      winners:
+      - Rio Tinto/IOC
+      - Hydro-Québec
+      - Steel mills
+      losers:
+      - Innu of Sheshatshiu, Natuashish, Matimekush & Uashat mak Mani-utenam
+      successors: []
+    timeline_links:
+      antecedents:
+      - 1534 Cartier / 1603 Tadoussac Fur Trade & 1670 HBC Charter
+      aftermath:
+      - Bill C-39 (S.C. 2026, c. 36) & Aug. 2026 Churchill Falls / Gull Island DCIA
+      modern_successors:
+      - Ongoing data-gathering & counsel-review draft
+    linked_vectors:
+    - INN-0001
+    - INN-0010
+    - INN-0012
+    - INN-VEC-0001
+    primary_source: Matimekush-Lac John & QMA CC39 briefs (local vault)
+    corroborating_sources: turtle-island-ca-nunavut-inuit-master-litigation
+    source_families:
+    - government_archive
+    - research_lead
+    citation: Upper Churchill (1969), Muskrat Falls & IOC/Rio Tinto Iron Ore Mining (Schefferville) (PENDING_PRIMARY_SOURCE)
+    evidence_hook: Data-gathering & counsel-review draft lead (not verified, not adjudicated).
+    source_artifact_id: BRIEF_INNU_MATIMEKUSH;BRIEF_QMA_MINING
+    sha256_hash: d7631f4049a038c45e77e1ec27f716d67f678838b6cbd9937f9a9b06ded88d92
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    traceability_tier: 2
+    hardened_date: '2026-12-30'
+    vein_node: true

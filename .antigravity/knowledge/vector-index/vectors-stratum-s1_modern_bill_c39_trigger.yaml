@@ -72,7 +72,7 @@ vector_index:
     - INN-0011
     - INN-VEC-0001
     primary_source: parl.ca / laws-lois.justice.gc.ca — S.C. 2026, c. 36 (local vault)
-    corroborating_sources: turtle-island-ca-nunavut-inuit-master-litigation
+    corroborating_sources: turtle-island-ca-nu-nunavut-inuit-master-litigation
     source_families:
     - government_archive
     - research_lead
@@ -138,7 +138,7 @@ vector_index:
     - INN-0003
     - INN-0004
     primary_source: S.C. 2026, c. 36 Part 1; House CC39 briefs (local vault)
-    corroborating_sources: turtle-island-ca-nunavut-inuit-master-litigation
+    corroborating_sources: turtle-island-ca-nu-nunavut-inuit-master-litigation
     source_families:
     - government_archive
     - research_lead
@@ -203,7 +203,7 @@ vector_index:
     - INN-0002
     - INN-0004
     primary_source: S.C. 2026, c. 36 Parts 2–3; RAC CC39 brief (local vault)
-    corroborating_sources: turtle-island-ca-nunavut-inuit-master-litigation
+    corroborating_sources: turtle-island-ca-nu-nunavut-inuit-master-litigation
     source_families:
     - government_archive
     - research_lead
@@ -259,7 +259,7 @@ vector_index:
     - INN-0005
     - INN-0006
     primary_source: parl.ca — S.C. 2025, c. 2 (local vault)
-    corroborating_sources: turtle-island-ca-nunavut-inuit-master-litigation
+    corroborating_sources: turtle-island-ca-nu-nunavut-inuit-master-litigation
     source_families:
     - government_archive
     - research_lead
@@ -316,7 +316,7 @@ vector_index:
     - INN-0004
     - INN-0006
     primary_source: S.C. 2021, c. 14 (local vault); CC39 briefs
-    corroborating_sources: turtle-island-ca-nunavut-inuit-master-litigation
+    corroborating_sources: turtle-island-ca-nu-nunavut-inuit-master-litigation
     source_families:
     - government_archive
     - research_lead
@@ -370,7 +370,7 @@ vector_index:
     - INN-0011
     - INN-VEC-0001
     primary_source: NL/QC/Canada Aug. 2026 announcements (PENDING_PRIMARY_SOURCE)
-    corroborating_sources: turtle-island-ca-nunavut-inuit-master-litigation
+    corroborating_sources: turtle-island-ca-nu-nunavut-inuit-master-litigation
     source_families:
     - government_archive
     - research_lead

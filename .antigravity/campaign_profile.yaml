@@ -1,10 +1,10 @@
 slug: turtle-island-ca-nl-qc-innu-master-litigation
-repo_path: W:/Legal/US_TURTLE_ISLAND_NATIVES/turtle-island-ca-nl-qc-innu-master-litigation
+repo_path: .
 offender_iso2: CA
 offending_nation: Canada, Quebec & Newfoundland and Labrador
 affected_people: Innu Nation of Nitassinan (Labrador & Eastern Quebec — Matimekush-Lac John, Sheshatshiu, Natuashish/Utshimassit,
   Uashat mak Mani-utenam)
-sister_primary_repo: turtle-island-ca-nunavut-inuit-master-litigation
+sister_primary_repo: turtle-island-ca-nu-nunavut-inuit-master-litigation
 sister_cross_refs:
 - turtle-island-ca-atlantic-first-nations-master-litigation
 - turtle-island-ca-qc-first-nations-master-litigation

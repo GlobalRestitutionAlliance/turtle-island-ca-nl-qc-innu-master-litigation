@@ -1,0 +1,58 @@
+vector_index:
+  campaign: turtle-island-ca-nl-qc-innu-master-litigation
+  engine: retroactive_vein_strata_engine v1.0.0
+  stratum: S6_FIRST_COLONIZATION
+  total_vectors: 1
+  last_updated: '2026-12-30T07:46:59.545049+00:00'
+  vectors:
+  - vector_id: INN-0013
+    vector_name: 1530s Basque Whaling, 1600-03 Tadoussac Post & 1670 HBC Charter
+    historical_date: 1530-1670
+    year_start: 1530
+    year_end: 1670
+    era: S6_FIRST_COLONIZATION
+    category: Earliest European Colonization (Nitassinan)
+    significance: CRITICAL
+    stratum: S6_FIRST_COLONIZATION
+    sector: CA_Strata
+    description: Basque/French whalers & fishers reached Labrador/North Shore in the 1530s (Red Bay); Pierre Chauvin
+      founded Tadoussac (1600, oldest French trading post in North America) on Innu territory, anchoring Champlain's
+      1603 alliance; 1670 HBC claimed northern Labrador drainage.
+    actors_and_roles:
+    - name: Basque/French Whalers, Chauvin/Champlain & HBC
+      category: CORPORATION
+      role: Early colonizers & traders
+      interest: Whale oil & furs
+    follow_the_money: Whale-oil & beaver-pelt extraction launched Canada's colonial fur economy directly from Innu
+      shores.
+    motive_and_quid_pro_quo: Control Gulf of St. Lawrence & Saguenay fur funnel.
+    beneficiaries_and_losers:
+      winners:
+      - French merchants
+      - HBC
+      losers:
+      - Innu (Montagnais/Naskapi) nations
+      successors: []
+    timeline_links:
+      antecedents:
+      - 1534 Cartier / 1603 Tadoussac Fur Trade & 1670 HBC Charter
+      aftermath:
+      - Bill C-39 (S.C. 2026, c. 36) & Aug. 2026 Churchill Falls / Gull Island DCIA
+      modern_successors:
+      - Ongoing data-gathering & counsel-review draft
+    linked_vectors:
+    - INN-0009
+    - INN-VEC-0001
+    primary_source: Parks Canada Red Bay / Tadoussac archives (PENDING_PRIMARY_SOURCE)
+    corroborating_sources: turtle-island-ca-nunavut-inuit-master-litigation
+    source_families:
+    - government_archive
+    - research_lead
+    citation: 1530s Basque Whaling, 1600-03 Tadoussac Post & 1670 HBC Charter (PENDING_PRIMARY_SOURCE)
+    evidence_hook: Data-gathering & counsel-review draft lead (not verified, not adjudicated).
+    source_artifact_id: null
+    sha256_hash: null
+    status: PENDING_PRIMARY_SOURCE
+    traceability_tier: 2
+    hardened_date: '2026-12-30'
+    vein_node: true
