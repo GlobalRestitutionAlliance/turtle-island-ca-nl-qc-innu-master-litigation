@@ -1,7 +1,7 @@
 # Restitution, Remediation & Co-Management Framework (UNQUANTIFIED)
 
 > **DRAFT FOR QUALIFIED COUNSEL REVIEW — NOT FILED — NOT LEGAL ADVICE — PENDING VERIFICATION**
-> Campaign: turtle-island-ca-nl-qc-innu-master-litigation | Offender: Canada, Quebec & Newfoundland and Labrador | Affected: Innu Nation of Nitassinan (Labrador & Eastern Quebec — Matimekush-Lac John, Sheshatshiu, Natuashish/Utshimassit, Uashat mak Mani-utenam) | Updated: 2026-12-30
+> Campaign: turtle-island-ca-nl-innu-master-litigation | Offender: Canada, Quebec & Newfoundland and Labrador | Affected: Innu Nation of Nitassinan (Labrador & Eastern Quebec — Matimekush-Lac John, Sheshatshiu, Natuashish/Utshimassit, Uashat mak Mani-utenam) | Updated: 2026-12-30
 
 ## 1. Valuation Discipline
 

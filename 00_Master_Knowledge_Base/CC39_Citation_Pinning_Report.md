@@ -1,4 +1,4 @@
-# Evidence-to-Draft Citation Pinning Report — `turtle-island-ca-nl-qc-innu-master-litigation`
+# Evidence-to-Draft Citation Pinning Report — `turtle-island-ca-nl-innu-master-litigation`
 
 **Generated:** 2027-01-02T08:59:45Z | **Bound Briefs in Repo Ledger:** **23** | **Draft Citations Pinned (Local SHA-256 + Page):** **5** | **Vault-Only Unbound Leads:** **7**
 > *Mechanical page-span pinning from `cc39_corpus_fts5.sqlite` (`PUBLIC_CAPTURE_UNAUTHENTICATED`). Zero legal verification claimed — Phase H qualified counsel must review original PDFs.*

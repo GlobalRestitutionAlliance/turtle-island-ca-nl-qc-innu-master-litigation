@@ -1,6 +1,6 @@
-# Pending Primary Sources — turtle-island-ca-nl-qc-innu-master-litigation
+# Pending Primary Sources — turtle-island-ca-nl-innu-master-litigation
 
-> Volunteer research & archival capture queue for `turtle-island-ca-nl-qc-innu-master-litigation`. Every `PENDING_PRIMARY_SOURCE` vector should be upgraded only with a real locally hashed artifact (`PUBLIC_CAPTURE_UNAUTHENTICATED`) and later reviewed by qualified counsel (`VERIFIED`).
+> Volunteer research & archival capture queue for `turtle-island-ca-nl-innu-master-litigation`. Every `PENDING_PRIMARY_SOURCE` vector should be upgraded only with a real locally hashed artifact (`PUBLIC_CAPTURE_UNAUTHENTICATED`) and later reviewed by qualified counsel (`VERIFIED`).
 
 | Vector ID | Year(s) | Node | Lead Source |
 | :--- | :---: | :--- | :--- |

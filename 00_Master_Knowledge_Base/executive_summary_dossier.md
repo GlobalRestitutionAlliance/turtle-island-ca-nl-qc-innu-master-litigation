@@ -20,7 +20,7 @@
 
 | Dimension | Repository | Status |
 |---|---|---|
-| This repo (primary offender) | `turtle-island-ca-nl-qc-innu-master-litigation` | SCAFFOLD |
+| This repo (primary offender) | `turtle-island-ca-nl-innu-master-litigation` | SCAFFOLD |
 | Related dimension repos | see `README.md` cross-refs and `ops-meta-repo-registry` | PENDING |
 
 ## 5. Research Thoroughness Doctrine

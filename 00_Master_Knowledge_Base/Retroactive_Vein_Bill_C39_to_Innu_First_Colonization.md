@@ -1,6 +1,6 @@
 # RETROACTIVE VEIN: Bill C-39 (S.C. 2026, c. 36) & Aug. 2026 Churchill Falls / Gull Island DCIA → 1534 Cartier / 1603 Tadoussac Fur Trade & 1670 HBC Charter
 
-**Campaign:** `turtle-island-ca-nl-qc-innu-master-litigation` | **Offending Nation:** Canada, Quebec & Newfoundland and Labrador (`CA`) | **Affected People:** Innu Nation of Nitassinan (Labrador & Eastern Quebec — Matimekush-Lac John, Sheshatshiu, Natuashish/Utshimassit, Uashat mak Mani-utenam)
+**Campaign:** `turtle-island-ca-nl-innu-master-litigation` | **Offending Nation:** Canada, Quebec & Newfoundland and Labrador (`CA`) | **Affected People:** Innu Nation of Nitassinan (Labrador & Eastern Quebec — Matimekush-Lac John, Sheshatshiu, Natuashish/Utshimassit, Uashat mak Mani-utenam)
 **Engine:** `retroactive_vein_strata_engine.py v1.0.0` | **Updated:** 2026-12-30
 > *Data-gathering, research-mapping & draft-preparation artifact — NOT verified, NOT adjudicated, NOT legal advice.*
 

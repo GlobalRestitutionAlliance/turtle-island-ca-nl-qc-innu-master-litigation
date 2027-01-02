@@ -1,3 +1,3 @@
-# Tools — turtle-island-ca-nl-qc-innu-master-litigation
+# Tools — turtle-island-ca-nl-innu-master-litigation
 
 Built with `../../../.opencode/retroactive_vein_strata_engine.py` + `bootstrap_and_expand_ca_repos.py`.

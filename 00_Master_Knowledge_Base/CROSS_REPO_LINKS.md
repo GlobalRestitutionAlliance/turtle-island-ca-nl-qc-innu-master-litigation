@@ -1,6 +1,6 @@
 # Cross-Repository Links — Advisory Metadata Only
 
-**Repository:** `turtle-island-ca-nl-qc-innu-master-litigation`
+**Repository:** `turtle-island-ca-nl-innu-master-litigation`
 **Updated:** 2026-12-30
 **Status:** advisory metadata. This is the ONLY place in this repository where other
 repositories are named. There are no load-bearing cross-repo imports, symlinks, or submodules:
@@ -12,7 +12,7 @@ standalone validation never reads another repository.
 | Distinct people - advisory | `turtle-island-ca-nu-nunavut-inuit-master-litigation` | `hist` | Inuit of Nunavut campaign - Innu is not Inuit. |
 | Proposed - registry pending, creation user-gated | `turtle-island-ca-nl-nunatsiavut-inuit-master-litigation` | `PENDING` | Labrador (Nunatsiavut) Inuit - distinct people; advisory only. |
 | Proposed - registry pending, creation user-gated | `turtle-island-ca-qc-nunavik-inuit-master-litigation` | `PENDING` | Nunavik Inuit - distinct people; advisory only. |
-| Neighbouring campaign | `turtle-island-ca-sk-mb-cree-master-litigation` | `hist` | nēhiyawak (Cree) campaign. |
+| Neighbouring campaign | `turtle-island-ca-sk-cree-master-litigation` | `hist` | nēhiyawak (Cree) campaign. |
 
 ## Scope boundary
 

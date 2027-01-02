@@ -1,7 +1,7 @@
-# turtle-island-ca-nl-qc-innu-master-litigation
+# turtle-island-ca-nl-innu-master-litigation
 
 **Offending Nation:** Canada, Quebec & Newfoundland and Labrador (`CA`) | **Affected People:** Innu Nation of Nitassinan (Labrador & Eastern Quebec — Matimekush-Lac John, Sheshatshiu, Natuashish/Utshimassit, Uashat mak Mani-utenam)
-**Repository Status:** `LIVE_PUBLIC_GRA` — `https://github.com/GlobalRestitutionAlliance/turtle-island-ca-nl-qc-innu-master-litigation`
+**Repository Status:** `LIVE_PUBLIC_GRA` — `https://github.com/GlobalRestitutionAlliance/turtle-island-ca-nl-innu-master-litigation`
 **Template Baseline:** `latam-us-cu-cuba-master-litigation` (`CUBA_BASELINE_STANDARD.md` — canonical `00`–`09`+`99` layout, `3d-timeline-engine/1.0`)
 **Primary Sister Flagship:** [`turtle-island-ca-nu-nunavut-inuit-master-litigation`](https://github.com/GlobalRestitutionAlliance/turtle-island-ca-nu-nunavut-inuit-master-litigation)
 **Updated:** 2027-01-02

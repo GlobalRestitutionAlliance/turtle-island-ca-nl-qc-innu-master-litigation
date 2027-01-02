@@ -1,4 +1,4 @@
-# Phase H Legal Accuracy Review Checklist — turtle-island-ca-nl-qc-innu-master-litigation
+# Phase H Legal Accuracy Review Checklist — turtle-island-ca-nl-innu-master-litigation
 
 **Status:** `PENDING_QUALIFIED_COUNSEL_REVIEW` (0 items signed off)
 

@@ -1,4 +1,4 @@
-slug: turtle-island-ca-nl-qc-innu-master-litigation
+slug: turtle-island-ca-nl-innu-master-litigation
 repo_path: .
 offender_iso2: CA
 offending_nation: Canada, Quebec & Newfoundland and Labrador
@@ -6,8 +6,8 @@ affected_people: Innu Nation of Nitassinan (Labrador & Eastern Quebec — Matime
   Uashat mak Mani-utenam)
 sister_primary_repo: turtle-island-ca-nu-nunavut-inuit-master-litigation
 sister_cross_refs:
-- turtle-island-ca-atlantic-first-nations-master-litigation
-- turtle-island-ca-qc-first-nations-master-litigation
+- turtle-island-ca-ns-master-litigation
+- turtle-island-ca-qc-master-litigation
 modern_anchor_label: Bill C-39 (S.C. 2026, c. 36) & Aug. 2026 Churchill Falls / Gull Island DCIA
 origin_anchor_label: 1534 Cartier / 1603 Tadoussac Fur Trade & 1670 HBC Charter
 vein_filename: Retroactive_Vein_Bill_C39_to_Innu_First_Colonization.md

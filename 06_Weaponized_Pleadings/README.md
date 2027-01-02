@@ -1,7 +1,7 @@
 # 06_Weaponized_Pleadings — Innu Nation communities of Nitassinan
 
 **Status:** `SCAFFOLD` — seed directory only. No filing, no cited instrument, no asserted claim.
-**Repository:** `turtle-island-ca-nl-qc-innu-master-litigation`
+**Repository:** `turtle-island-ca-nl-innu-master-litigation`
 **Updated:** 2026-12-30
 
 ## Purpose

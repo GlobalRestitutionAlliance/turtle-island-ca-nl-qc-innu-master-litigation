@@ -1,7 +1,7 @@
-# Master Armory Manifest — turtle-island-ca-nl-qc-innu-master-litigation
+# Master Armory Manifest — turtle-island-ca-nl-innu-master-litigation
 
 - **Updated:** 2027-01-02
-- **Status:** `LIVE_PUBLIC_GRA` — `https://github.com/GlobalRestitutionAlliance/turtle-island-ca-nl-qc-innu-master-litigation`
+- **Status:** `LIVE_PUBLIC_GRA` — `https://github.com/GlobalRestitutionAlliance/turtle-island-ca-nl-innu-master-litigation`
 - **Vectors:** **15** (**9** vein anchors across **9** strata)
 - **Distinct Actors:** **25** | **Bidirectional Edges:** **28** | **Interlock Chains:** **3**
 - **Clean Hashed Ledger Artifacts:** **23** (**23** with `cas.pointer/1` `cas_sha256` sidecars)
