@@ -11,5 +11,11 @@
   "status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "captured_at": "2026-12-30T07:45:45.614720+00:00",
   "custodian": "GRA automated local harvest (pending human/counsel review)",
-  "repo_ledger_path": "03_Evidentiary_Exhibits/Immutable_Ledger/BRIEF_QMA_MINING.pdf"
+  "repo_ledger_path": "03_Evidentiary_Exhibits/Immutable_Ledger/BRIEF_QMA_MINING.pdf",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "0b3bf0224613526a2ae79fe0ca7415ddb76764904d433a849562f6ac341c8a0e",
+  "cas_rel": "objects/0b/3b/0b3bf0224613526a2ae79fe0ca7415ddb76764904d433a849562f6ac341c8a0e.pdf",
+  "cas_bytes": 394451,
+  "cas_ext": ".pdf",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

@@ -1,0 +1,60 @@
+vector_index:
+  campaign: turtle-island-ca-nl-qc-innu-master-litigation
+  engine: retroactive_vein_strata_engine v1.0.0
+  stratum: S3_UNCEDED_NITASSINAN
+  total_vectors: 1
+  last_updated: '2026-12-30T07:46:59.545049+00:00'
+  vectors:
+  - vector_id: INN-VEC-0001
+    vector_name: Nitassinan (Innu territory) absence of treaty (verify)
+    historical_date: 1603-2026
+    year_start: 1603
+    year_end: 2026
+    era: S3_UNCEDED_NITASSINAN
+    category: Unceded Title Anchor
+    significance: CRITICAL
+    stratum: S3_UNCEDED_NITASSINAN
+    sector: CA_Strata
+    description: Preserved existing skeleton vector. Nitassinan — spanning ~hundreds of thousands of sq km across
+      eastern Quebec and Labrador — was never ceded by any historic treaty. Negotiated Tshash Petapen (New Dawn)
+      frameworks remain contested between Labrador & Quebec Innu bands (e.g., Uashat mak Mani-utenam).
+    actors_and_roles:
+    - name: Innu Nations (Labrador & Quebec)
+      category: FIRST_NATION
+      role: Unceded title holders
+      interest: Protect Nitassinan sovereignty & river basins
+    follow_the_money: Multi-billion-dollar hydro & iron-ore wealth extracted with zero historic treaty cession.
+    motive_and_quid_pro_quo: Ignore cross-border Labrador/Quebec Innu unity via separate provincial borders.
+    beneficiaries_and_losers:
+      winners:
+      - Hydro-Québec, NL Hydro, IOC/Rio Tinto
+      losers:
+      - Innu communities across NL & QC
+      successors: []
+    timeline_links:
+      antecedents:
+      - 1534 Cartier / 1603 Tadoussac Fur Trade & 1670 HBC Charter
+      aftermath:
+      - Bill C-39 (S.C. 2026, c. 36) & Aug. 2026 Churchill Falls / Gull Island DCIA
+      modern_successors:
+      - Ongoing data-gathering & counsel-review draft
+    linked_vectors:
+    - INN-0001
+    - INN-0008
+    - INN-0010
+    - INN-0011
+    - INN-0012
+    - INN-0013
+    primary_source: Innu de Matimekush-Lac John & Naskapi CC39 briefs (local vault)
+    corroborating_sources: turtle-island-ca-nu-nunavut-inuit-master-litigation
+    source_families:
+    - government_archive
+    - research_lead
+    citation: Nitassinan (Innu territory) absence of treaty (verify) (PENDING_PRIMARY_SOURCE)
+    evidence_hook: Data-gathering & counsel-review draft lead (not verified, not adjudicated).
+    source_artifact_id: BRIEF_INNU_MATIMEKUSH;BRIEF_NASKAPI
+    sha256_hash: d7631f4049a038c45e77e1ec27f716d67f678838b6cbd9937f9a9b06ded88d92
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    traceability_tier: 2
+    hardened_date: '2026-12-30'
+    vein_node: true

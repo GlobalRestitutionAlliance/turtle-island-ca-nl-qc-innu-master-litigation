@@ -11,5 +11,11 @@
   "status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "captured_at": "2026-12-30T07:45:43.893233+00:00",
   "custodian": "GRA automated local harvest (pending human/counsel review)",
-  "repo_ledger_path": "03_Evidentiary_Exhibits/Immutable_Ledger/BRIEF_NASKAPI.pdf"
+  "repo_ledger_path": "03_Evidentiary_Exhibits/Immutable_Ledger/BRIEF_NASKAPI.pdf",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "e3e8797fff60c6700e7d7793e0bd5451e65728b51f0bdae7484d26eb4e6fae26",
+  "cas_rel": "objects/e3/e8/e3e8797fff60c6700e7d7793e0bd5451e65728b51f0bdae7484d26eb4e6fae26.pdf",
+  "cas_bytes": 1321430,
+  "cas_ext": ".pdf",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

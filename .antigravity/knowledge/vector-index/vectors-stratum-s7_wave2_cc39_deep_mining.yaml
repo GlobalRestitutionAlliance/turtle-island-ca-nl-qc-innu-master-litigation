@@ -1,0 +1,49 @@
+vector_index:
+  campaign: turtle-island-ca-nl-qc-innu-master-litigation
+  engine: retroactive_vein_strata_engine v1.0.0
+  stratum: S7_WAVE2_CC39_DEEP_MINING
+  total_vectors: 1
+  last_updated: '2027-01-02T07:11:49Z'
+  vectors:
+  - vector_id: INN-s7w2-0001
+    vector_name: 'Wave2 CC39 Deep Mining — Indigenous Rights Governance (nl-qc-innu): BRIEF_INNU_MATIMEKUSH'
+    historical_date: 2025-2026
+    year_start: 2025
+    year_end: 2026
+    era: S7_WAVE2_CC39_DEEP_MINING
+    category: CC39 Brief-Cluster Vector
+    significance: HIGH
+    stratum: S7_WAVE2_CC39_DEEP_MINING
+    sector: CA_Strata
+    description: Grounded in cc39_corpus_fts5.sqlite row(s) BRIEF_INNU_MATIMEKUSH p.1 (sha256:d7631f4049a0…); unauthenticated public capture of the 45th Parl. CC39 committee record.
+    actors_and_roles:
+    - name: Innu Matimekush (CC39 brief filer)
+      category: CC39_BRIEF_FILER
+      role: Submitted brief to the 45th Parl. CC39 committee
+      interest: Not established on current corpus
+    follow_the_money: No monetary flows are quantified in corpus row(s) BRIEF_INNU_MATIMEKUSH p.1; funding-path analysis pending primary-source capture.
+    motive_and_quid_pro_quo: Motives/incentives are not established on the current corpus; see cited passages in BRIEF_INNU_MATIMEKUSH.
+    beneficiaries_and_losers:
+      winners: []
+      losers: []
+      successors: []
+    timeline_links:
+      antecedents:
+      - INN-0001
+      aftermath:
+      - Bill C-39 implementation & judicial-review record (pending primary-source capture)
+      modern_successors: []
+    linked_vectors:
+    - INN-0001
+    primary_source: 'https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14314560/br-external/ConseilDeBandeDeLaNationInnuDeMatimekushLac-John-e.pdf (ourcommons.ca CC39 brief; local vault: cc39_corpus_fts5.sqlite)'
+    corroborating_sources: cc39_corpus_fts5.sqlite (306 briefs; briefs/citations/pages_fts)
+    source_families:
+    - parliamentary_committee_record
+    citation: Building Canada Strong Act (Bill C-39, S.C. 2026, c. 36) — BRIEF_INNU_MATIMEKUSH p.1
+    evidence_hook: 'Corpus-grounded lead (not verified, not adjudicated): indigenous rights governance signal in BRIEF_INNU_MATIMEKUSH p.1.'
+    source_artifact_id: BRIEF_INNU_MATIMEKUSH
+    sha256_hash: d7631f4049a038c45e77e1ec27f716d67f678838b6cbd9937f9a9b06ded88d92
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    traceability_tier: 2
+    hardened_date: '2027-01-02'
+    vein_node: true

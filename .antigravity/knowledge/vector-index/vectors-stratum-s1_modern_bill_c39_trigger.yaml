@@ -15,11 +15,7 @@ vector_index:
     significance: CRITICAL
     stratum: S1_MODERN_BILL_C39_TRIGGER
     sector: CA_Strata
-    description: Omnibus legislation introduced Sept. 21, 2026 (45th Parl., 1st Sess.) and receiving Royal Assent
-      Dec. 16, 2026 (S.C. 2026, c. 36). Imposes a targeted one-year federal decision timeline, 'Regions of National
-      Interest' designation powers, consolidated single decision statements, early-works pathways, transport/port
-      amendments (Part 2), and expanded Canada Labour Code s. 107 powers (Part 3). Direct trigger across Nitassinan
-      (Labrador/QC), Churchill River / Gull Island hydro, Iron Ore mines (Schefferville/IOC) & Labrador West transmission.
+    description: Omnibus legislation introduced Sept. 21, 2026 (45th Parl., 1st Sess.) and receiving Royal Assent Dec. 16, 2026 (S.C. 2026, c. 36). Imposes a targeted one-year federal decision timeline, 'Regions of National Interest' designation powers, consolidated single decision statements, early-works pathways, transport/port amendments (Part 2), and expanded Canada Labour Code s. 107 powers (Part 3). Direct trigger across Nitassinan (Labrador/QC), Churchill River / Gull Island hydro, Iron Ore mines (Schefferville/IOC) & Labrador West transmission.
     actors_and_roles:
     - &id001
       name: Crown in Right of Canada
@@ -40,18 +36,15 @@ vector_index:
       category: EXECUTIVE
       role: Sponsoring government & OIC designating authority
       interest: One-year project approvals and national trade-corridor acceleration
-    follow_the_money: Accelerates capital deployment into mines, pipelines, transmission, hydro, nuclear, rail,
-      and port assets; shifts technical/legal review & cumulative-effects costs onto Indigenous communities.
-    motive_and_quid_pro_quo: Eliminate multi-year federal review timelines framed as economic drag while centralizing
-      Crown approval authority.
+    follow_the_money: Accelerates capital deployment into mines, pipelines, transmission, hydro, nuclear, rail, and port assets; shifts technical/legal review & cumulative-effects costs onto Indigenous communities.
+    motive_and_quid_pro_quo: Eliminate multi-year federal review timelines framed as economic drag while centralizing Crown approval authority.
     beneficiaries_and_losers:
       winners:
       - Federal Treasury
       - Resource/infrastructure proponents
       - Export logistics operators
       losers:
-      - Innu Nation of Nitassinan (Labrador & Eastern Quebec — Matimekush-Lac John, Sheshatshiu, Natuashish/Utshimassit,
-        Uashat mak Mani-utenam)
+      - Innu Nation of Nitassinan (Labrador & Eastern Quebec — Matimekush-Lac John, Sheshatshiu, Natuashish/Utshimassit, Uashat mak Mani-utenam)
       - Downstream watersheds & harvesting economies
       successors: []
     timeline_links:
@@ -71,15 +64,14 @@ vector_index:
     - INN-0010
     - INN-0011
     - INN-VEC-0001
+    - INN-s7w2-0001
     primary_source: parl.ca / laws-lois.justice.gc.ca — S.C. 2026, c. 36 (local vault)
     corroborating_sources: turtle-island-ca-nu-nunavut-inuit-master-litigation
     source_families:
     - government_archive
     - research_lead
-    citation: Building Canada Strong Act, S.C. 2026, c. 36 (Bill C-39, 45th Parl., 1st Sess., Royal Assent Dec.
-      16, 2026)
-    evidence_hook: Statutory text anchor for Federal Court judicial review, s. 35 duty-to-consult & UNDRIP Act inconsistency
-      analysis.
+    citation: Building Canada Strong Act, S.C. 2026, c. 36 (Bill C-39, 45th Parl., 1st Sess., Royal Assent Dec. 16, 2026)
+    evidence_hook: Statutory text anchor for Federal Court judicial review, s. 35 duty-to-consult & UNDRIP Act inconsistency analysis.
     source_artifact_id: BILL_C39_SUMMARY_HTML;BILL_C39_ROYAL_ASSENT_HTML;CC39_REPORT_1_HTML;BRIEF_AFN;BRIEF_INNU_MATIMEKUSH;BRIEF_NASKAPI;BRIEF_QMA_MINING;BRIEF_FONDATION_RIVIERES
     sha256_hash: 3e04c33259dc5f32d0933107c6f8a7808695b47e81c97d374e2cadeb7b684d9b
     status: PUBLIC_CAPTURE_UNAUTHENTICATED
@@ -96,10 +88,7 @@ vector_index:
     significance: CRITICAL
     stratum: S1_MODERN_BILL_C39_TRIGGER
     sector: CA_Strata
-    description: Amends the Impact Assessment Act, Canadian Energy Regulator Act, Canadian Navigable Waters Act,
-      CEPA, Species at Risk Act, and Fisheries Act to enable regional pre-approvals, a 365-day federal review window,
-      and single-statement consolidated permits across Nitassinan (Labrador/QC), Churchill River / Gull Island hydro,
-      Iron Ore mines (Schefferville/IOC) & Labrador West transmission.
+    description: Amends the Impact Assessment Act, Canadian Energy Regulator Act, Canadian Navigable Waters Act, CEPA, Species at Risk Act, and Fisheries Act to enable regional pre-approvals, a 365-day federal review window, and single-statement consolidated permits across Nitassinan (Labrador/QC), Churchill River / Gull Island hydro, Iron Ore mines (Schefferville/IOC) & Labrador West transmission.
     actors_and_roles:
     - name: Impact Assessment Agency of Canada (IAAC)
       category: AGENCY
@@ -113,17 +102,14 @@ vector_index:
       category: INDIGENOUS_ORG
       role: Cumulative effects scrutiny
       interest: Prevent sacrifice-zone approvals
-    follow_the_money: Reduces proponent carrying/financing costs while compressing community technical, ecological,
-      and traditional-knowledge review capacity.
-    motive_and_quid_pro_quo: Convert discretionary environmental and Indigenous checkpoints into predictable executive
-      schedules.
+    follow_the_money: Reduces proponent carrying/financing costs while compressing community technical, ecological, and traditional-knowledge review capacity.
+    motive_and_quid_pro_quo: Convert discretionary environmental and Indigenous checkpoints into predictable executive schedules.
     beneficiaries_and_losers:
       winners:
       - Proponents & lenders
       - Federal permitting bureaucracy
       losers:
-      - Innu Nation of Nitassinan (Labrador & Eastern Quebec — Matimekush-Lac John, Sheshatshiu, Natuashish/Utshimassit,
-        Uashat mak Mani-utenam)
+      - Innu Nation of Nitassinan (Labrador & Eastern Quebec — Matimekush-Lac John, Sheshatshiu, Natuashish/Utshimassit, Uashat mak Mani-utenam)
       - Local ecosystems & species at risk
       successors: []
     timeline_links:
@@ -143,8 +129,7 @@ vector_index:
     - government_archive
     - research_lead
     citation: Building Canada Strong Act, S.C. 2026, c. 36, Part 1
-    evidence_hook: Supports Haida / Mikisew Cree / Clyde River adequacy-of-consultation & cumulative-effects evidentiary
-      framing.
+    evidence_hook: Supports Haida / Mikisew Cree / Clyde River adequacy-of-consultation & cumulative-effects evidentiary framing.
     source_artifact_id: BILL_C39_ROYAL_ASSENT_HTML;BRIEF_ECOJUSTICE;BRIEF_ICA
     sha256_hash: 248698538bce130e559ec1b282dfa7d6b8fd8ac842e99420cbb6450525ea3247
     status: PUBLIC_CAPTURE_UNAUTHENTICATED
@@ -161,10 +146,7 @@ vector_index:
     significance: HIGH
     stratum: S1_MODERN_BILL_C39_TRIGGER
     sector: CA_Strata
-    description: Restructures marine, port, rail, and trade-corridor authorities ('Keep Canada Moving') and federal
-      labour-dispute intervention powers under Canada Labour Code s. 107 ('Canada Strong for All'), reducing disruption
-      risk along export corridors intersecting Nitassinan (Labrador/QC), Churchill River / Gull Island hydro, Iron
-      Ore mines (Schefferville/IOC) & Labrador West transmission.
+    description: Restructures marine, port, rail, and trade-corridor authorities ('Keep Canada Moving') and federal labour-dispute intervention powers under Canada Labour Code s. 107 ('Canada Strong for All'), reducing disruption risk along export corridors intersecting Nitassinan (Labrador/QC), Churchill River / Gull Island hydro, Iron Ore mines (Schefferville/IOC) & Labrador West transmission.
     actors_and_roles:
     - name: Transport Canada
       category: AGENCY
@@ -178,8 +160,7 @@ vector_index:
       category: INDUSTRY_ASSOC
       role: Port & shipping lobby
       interest: Marine expansion & labour stability
-    follow_the_money: Protects freight, export-terminal, and supply-chain cashflows; restricts strike/leverage remedies
-      in federally regulated corridor sectors.
+    follow_the_money: Protects freight, export-terminal, and supply-chain cashflows; restricts strike/leverage remedies in federally regulated corridor sectors.
     motive_and_quid_pro_quo: Prevent port/rail/supply-chain bottlenecks during export expansion.
     beneficiaries_and_losers:
       winners:
@@ -188,8 +169,7 @@ vector_index:
       - Commodity shippers
       losers:
       - Federally regulated workers
-      - Innu Nation of Nitassinan (Labrador & Eastern Quebec — Matimekush-Lac John, Sheshatshiu, Natuashish/Utshimassit,
-        Uashat mak Mani-utenam)
+      - Innu Nation of Nitassinan (Labrador & Eastern Quebec — Matimekush-Lac John, Sheshatshiu, Natuashish/Utshimassit, Uashat mak Mani-utenam)
       successors: []
     timeline_links:
       antecedents:
@@ -216,8 +196,7 @@ vector_index:
     hardened_date: '2026-12-30'
     vein_node: false
   - vector_id: INN-0004
-    vector_name: Bill C-5 (One Canadian Economy / Building Canada Act, S.C. 2025, c. 2) — Immediate Legislative
-      Predecessor
+    vector_name: Bill C-5 (One Canadian Economy / Building Canada Act, S.C. 2025, c. 2) — Immediate Legislative Predecessor
     historical_date: '2025'
     year_start: 2025
     year_end: 2025
@@ -226,24 +205,19 @@ vector_index:
     significance: CRITICAL
     stratum: S1_MODERN_BILL_C39_TRIGGER
     sector: CA_Strata
-    description: Introduced June 6, 2025 and granted Royal Assent June 26, 2025 (20 calendar days). Created the
-      Schedule 1 'projects of national interest' fast-track framework directly preceding and expanding into Bill
-      C-39 (2026).
+    description: Introduced June 6, 2025 and granted Royal Assent June 26, 2025 (20 calendar days). Created the Schedule 1 'projects of national interest' fast-track framework directly preceding and expanding into Bill C-39 (2026).
     actors_and_roles:
     - *id001
     - *id002
     - *id003
-    follow_the_money: Fast-tracks national-interest capital projects and enables federal loan-guarantee / financing
-      alignment.
-    motive_and_quid_pro_quo: Establish Cabinet-level statutory shortcutting precedent ahead of the broader Bill
-      C-39 omnibus overhaul.
+    follow_the_money: Fast-tracks national-interest capital projects and enables federal loan-guarantee / financing alignment.
+    motive_and_quid_pro_quo: Establish Cabinet-level statutory shortcutting precedent ahead of the broader Bill C-39 omnibus overhaul.
     beneficiaries_and_losers:
       winners:
       - Designated project proponents
       - Federal trade-corridor strategy
       losers:
-      - Innu Nation of Nitassinan (Labrador & Eastern Quebec — Matimekush-Lac John, Sheshatshiu, Natuashish/Utshimassit,
-        Uashat mak Mani-utenam)
+      - Innu Nation of Nitassinan (Labrador & Eastern Quebec — Matimekush-Lac John, Sheshatshiu, Natuashish/Utshimassit, Uashat mak Mani-utenam)
       successors: []
     timeline_links:
       antecedents:
@@ -281,10 +255,7 @@ vector_index:
     significance: HIGH
     stratum: S1_MODERN_BILL_C39_TRIGGER
     sector: CA_Strata
-    description: Parliament enacted the United Nations Declaration on the Rights of Indigenous Peoples Act (S.C.
-      2021, c. 14) requiring federal laws to be aligned with UNDRIP, including Free, Prior, and Informed Consent
-      (Arts. 19, 26, 29, 32). Bill C-39 passed without amendments embedding s. 35, Duty to Consult, or UNDRIP/FPIC
-      safeguards.
+    description: Parliament enacted the United Nations Declaration on the Rights of Indigenous Peoples Act (S.C. 2021, c. 14) requiring federal laws to be aligned with UNDRIP, including Free, Prior, and Informed Consent (Arts. 19, 26, 29, 32). Bill C-39 passed without amendments embedding s. 35, Duty to Consult, or UNDRIP/FPIC safeguards.
     actors_and_roles:
     - name: Crown in Right of Canada
       category: STATE
@@ -301,8 +272,7 @@ vector_index:
       - Fast-track proponents
       - Crown executive discretion
       losers:
-      - Innu Nation of Nitassinan (Labrador & Eastern Quebec — Matimekush-Lac John, Sheshatshiu, Natuashish/Utshimassit,
-        Uashat mak Mani-utenam)
+      - Innu Nation of Nitassinan (Labrador & Eastern Quebec — Matimekush-Lac John, Sheshatshiu, Natuashish/Utshimassit, Uashat mak Mani-utenam)
       successors: []
     timeline_links:
       antecedents:
@@ -338,8 +308,7 @@ vector_index:
     significance: CRITICAL
     stratum: S1_MODERN_BILL_C39_TRIGGER
     sector: CA_Strata
-    description: NL, Quebec & Canada signed Aug. 2026 Definitive Cooperation and Implementation Agreement (~$70B
-      planned suite) covering Churchill Falls refurbishment, Gull Island 2,700 MW dam, wind & Labrador West transmission.
+    description: NL, Quebec & Canada signed Aug. 2026 Definitive Cooperation and Implementation Agreement (~$70B planned suite) covering Churchill Falls refurbishment, Gull Island 2,700 MW dam, wind & Labrador West transmission.
     actors_and_roles:
     - name: NL Hydro, Hydro-Québec, Canada
       category: CROWN_CORP
@@ -349,8 +318,7 @@ vector_index:
       category: FIRST_NATION
       role: Affected title holders
       interest: Equity, river protection & cross-border consent
-    follow_the_money: Federal financing/loan guarantees backing ~$70B energy buildout over Mishta-shipu (Churchill
-      River).
+    follow_the_money: Federal financing/loan guarantees backing ~$70B energy buildout over Mishta-shipu (Churchill River).
     motive_and_quid_pro_quo: Replace expiring 1969 contract with expanded hydro/wind generation.
     beneficiaries_and_losers:
       winners:
